@@ -7,7 +7,7 @@
 
 <h1 align="center">PP Clash</h1>
 
-<p align="center"><strong>A mihomo client for desktop and Android. Your connections at a glance.</strong></p>
+<p align="center">A cross-platform mihomo client for macOS, Windows, Linux, and Android.</p>
 <p align="center"><a href="https://github.com/pp-clash-org/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/pp-clash-org/.github/blob/main/profile/README.zh-CN.md">简体中文</a></p>
 
 <p align="center">
@@ -18,8 +18,6 @@
 
 <p align="center"><a href="https://github.com/JasperPengC/pp-clash/releases/latest">Download</a> · <a href="https://github.com/JasperPengC/pp-clash">Source code</a> · <a href="https://github.com/JasperPengC/pp-clash/blob/main/README.md">Documentation</a> · <a href="https://jasperpengc.github.io/ppclash/">Website</a></p>
 
-> **PP Clash does not provide proxy servers or subscription services.** Bring your own subscription or configuration file.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasperPengC/pp-clash/main/assets/readme/showcase-dark.webp">
@@ -29,7 +27,7 @@
 
 <p align="center"><sub>0.2.4 desktop and Android UI · Development preview with demo data; illustrated device frames.</sub></p>
 
-## One client across your devices
+## Features
 
 - **Subscriptions and nodes.** Import subscriptions or local configs, compare latency, and view usage and expiry dates.
 - **Subscription collections.** Use the built-in Sub-Store service to combine sources, filter or rename nodes, preview results, and apply a collection.
@@ -37,27 +35,31 @@
 - **Traffic and routing.** View connections, rules, DNS, and logs. Use System Proxy or TUN on desktop and the system VPN on Android.
 - **Desktop and mobile controls.** A compact desktop tray panel, a touch layout on Android, and light, dark, and system themes.
 
-## Current release: 0.2.4
+## Downloads
 
-Installers are available for macOS Intel / Apple silicon, Windows x64 / ARM64, Linux x64 / ARM64, and Android ARM64 / x86_64. Android requires version 7.0 or later on a 64-bit device; macOS requires version 13.5 or later. See the [project README](https://github.com/JasperPengC/pp-clash/blob/main/README.md#downloads) for package choices and platform validation status.
+Choose a package from the [latest release](https://github.com/JasperPengC/pp-clash/releases/latest), then import your subscription or configuration file.
 
-The official Android 0.2.3 → 0.2.4 upgrade has been verified in the x86_64 emulator, preserving subscriptions and backup settings. Android updates require the same release signing certificate.
+Packages are available for macOS Intel / Apple silicon, Windows x64 / ARM64, Linux x64 / ARM64, and Android ARM64 / x86_64. macOS requires version 13.5 or later; Android requires version 7.0 or later on a 64-bit device.
 
-[Latest packages](https://github.com/JasperPengC/pp-clash/releases/latest) · [0.2.4 release notes](https://github.com/JasperPengC/pp-clash/releases/tag/v0.2.4)
+See the [project README](https://github.com/JasperPengC/pp-clash/blob/main/README.md#downloads) for installation notes and the actual platform test coverage. Android updates require the same signing certificate.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JasperPengC/pp-clash/main/assets/readme/android-dark.webp">
-    <img src="https://raw.githubusercontent.com/JasperPengC/pp-clash/main/assets/readme/android-light.webp" width="620" alt="PP Clash 0.2.4 Android overview and subscriptions, showing connection controls, usage, expiry dates, and subscription actions">
+    <img src="https://raw.githubusercontent.com/JasperPengC/pp-clash/main/assets/readme/android-light.webp" width="520" alt="PP Clash 0.2.4 Android overview and subscriptions, showing connection controls, usage, expiry dates, and subscription actions">
   </picture>
 </p>
 
-<p align="center"><sub>Android overview and subscriptions · Development preview with demo data.</sub></p>
+<p align="center"><sub>Android overview and subscriptions · 0.2.4 development preview with demo data.</sub></p>
 
 ## Project links
 
 Application source, issues, and releases are maintained in [JasperPengC/pp-clash](https://github.com/JasperPengC/pp-clash). This organization is an additional project entry point.
 
 [Report a bug or request a feature](https://github.com/JasperPengC/pp-clash/issues) · [中文文档](https://github.com/JasperPengC/pp-clash/blob/main/README.zh-CN.md) · [Third-party notices](https://github.com/JasperPengC/pp-clash/blob/main/THIRD_PARTY_NOTICES.md)
+
+Include the version, operating system and reproduction steps in bug reports. Remove subscription URLs, credentials and browsing records before sharing. Use [private reporting](https://github.com/JasperPengC/pp-clash/security/advisories/new) for vulnerabilities, or follow the [security guide](https://github.com/JasperPengC/pp-clash/blob/main/SECURITY.md) if that form is unavailable.
+
+[Project policy](https://github.com/JasperPengC/pp-clash/blob/main/PROJECT_POLICY.md) · [Privacy](https://github.com/JasperPengC/pp-clash/blob/main/PRIVACY.md) · [Source and rebuilding](https://github.com/JasperPengC/pp-clash/blob/main/SOURCE_CODE.md) · [Contributing](https://github.com/JasperPengC/pp-clash/blob/main/CONTRIBUTING.md)
 
 Built with [mihomo](https://github.com/MetaCubeX/mihomo), Tauri, Rust, React, and TypeScript. Licensed under [AGPL-3.0-only](https://github.com/JasperPengC/pp-clash/blob/main/LICENSE).
